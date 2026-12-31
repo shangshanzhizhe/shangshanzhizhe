@@ -6,6 +6,8 @@
 
 <img align="right" src="https://github-readme-stats.vercel.app/api?username=shangshanzhizhe&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff&hide_title=true" />
 
+- 🌐 Personal website: [shangshanzhizhe.github.io](https://shangshanzhizhe.github.io/)
+
 - 📫 How to reach me: shangzhezhang@gmail.com
 
 - 🌱 I’m currently learning mathematical and computional basis of bioinformatics algorithms
