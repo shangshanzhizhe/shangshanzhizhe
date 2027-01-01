@@ -1,41 +1,34 @@
-# Hi there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40">
+<a href="https://shangshanzhizhe.github.io/"><img src="assets/banner.svg" width="100%" alt="Shangzhe (Shawn) Zhang. I study how genomes rearrange."></a>
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=page.id)
+<p align="center">
+  <a href="https://shangshanzhizhe.github.io/"><b>Website</b></a> ·
+  <a href="https://shangshanzhizhe.github.io/cv.html"><b>Publications &amp; CV</b></a> ·
+  <a href="https://scholar.google.com/citations?user=KXewDboAAAAJ"><b>Google Scholar</b></a> ·
+  <a href="mailto:shangzhezhang@gmail.com"><b>Email</b></a>
+</p>
 
-## About me
+I am an evolutionary biologist and a postdoc at UC Riverside. I work on how large structural changes in genomes (inversions, supergenes, centromeres) arise and what they do to the organisms that carry them, mostly in ants and crickets, and earlier in yaks and other animals of the Qinghai-Tibet Plateau.
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=shangshanzhizhe&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff&hide_title=true" />
+<img src="assets/loci.svg" width="100%" alt="An ant walks along a chromosome with four research loci.">
 
-- 🌐 Personal website: [shangshanzhizhe.github.io](https://shangshanzhizhe.github.io/)
+<img src="assets/signals.svg" width="100%" alt="A cricket song fading into silence, and a centromere satellite array.">
 
-- 📫 How to reach me: shangzhezhang@gmail.com
+## Open workflows, written in Chinese
 
-- 🌱 I’m currently learning mathematical and computional basis of bioinformatics algorithms
+<a href="https://github.com/shangshanzhizhe/Work_flow_of_population_genetics"><img src="assets/workflows.svg" width="100%" alt="Population-genetics workflows: reads, variants, annotation, structure, demographic history, structural variants."></a>
 
-- 🤔 I’m looking for help with a right learning path to bioinformatics tools developing
+[**Work_flow_of_population_genetics**](https://github.com/shangshanzhizhe/Work_flow_of_population_genetics) · 群体遗传学常用分析流程和脚本
 
-### Academic Me
+When I started in population genomics, almost nothing practical was written in Chinese. So I wrote down every pipeline I ran, step by step, and kept it public: read cleaning and mapping, GATK4 variant calling and filtering, ANNOVAR annotation, PCA and population structure, kinship, PSMC and MSMC demographic history, structural variants, pan-genomes, genome assembly and annotation, transcriptomes and methylation. It has been online since 2019 and has been starred more than 120 times and forked more than 30 times, mostly by students working through their first resequencing project.
 
-<img src='https://github.com/shangshanzhizhe/Work_flow_of_population_genetics/blob/master/wordcloud.png' width='200'>
+## More code
 
-## My collections of all kinds of badges (on the spur of the moment)
+| | |
+|---|---|
+| [**contact-map-curator**](https://github.com/shangshanzhizhe/contact-map-curator) | Interactive genome assembly curation with Hi-C, Pore-C and CiFi contact maps. |
+| [**local_pca_mds**](https://github.com/shangshanzhizhe/local_pca_mds) | Local population structure along the genome with PCA and MDS. |
+| [**Formica_centromere**](https://github.com/shangshanzhizhe/Formica_centromere) | Centromere analyses in *Formica* ants. |
+| [**YakPopulationSV**](https://github.com/shangshanzhizhe/YakPopulationSV) | Population genetics of structural variants in yak domestication. |
+| [**bioinformatics_study**](https://github.com/shangshanzhizhe/bioinformatics_study) | 生物信息学基础算法的 Python 实现. Classic bioinformatics algorithms in Python. |
 
-Codewars ![codewars](https://www.codewars.com/users/bincheng/badges/micro)
-
-[freeCodeCamp Certification of **Data Analysis with Python**](https://www.freecodecamp.org/certification/bincheng/data-analysis-with-python-v7)
-
-
-<!--
-**shangshanzhizhe/shangshanzhizhe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Every figure on this page is a hand-written animated SVG stored in this repository. No external badge services.</sub>
