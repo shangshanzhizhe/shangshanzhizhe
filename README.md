@@ -21,14 +21,15 @@ I am an evolutionary biologist and a postdoc at UC Riverside. I work on how larg
 
 When I started in population genomics, almost nothing practical was written in Chinese. So I wrote down every pipeline I ran, step by step, and kept it public: read cleaning and mapping, GATK4 variant calling and filtering, ANNOVAR annotation, PCA and population structure, kinship, PSMC and MSMC demographic history, structural variants, pan-genomes, genome assembly and annotation, transcriptomes and methylation. It has been online since 2019 and has been starred more than 120 times and forked more than 30 times, mostly by students working through their first resequencing project.
 
-## More code
+## More code and tools
 
 | | |
 |---|---|
-| [**contact-map-curator**](https://github.com/shangshanzhizhe/contact-map-curator) | Interactive genome assembly curation with Hi-C, Pore-C and CiFi contact maps. |
-| [**local_pca_mds**](https://github.com/shangshanzhizhe/local_pca_mds) | Local population structure along the genome with PCA and MDS. |
-| [**Formica_centromere**](https://github.com/shangshanzhizhe/Formica_centromere) | Centromere analyses in *Formica* ants. |
-| [**YakPopulationSV**](https://github.com/shangshanzhizhe/YakPopulationSV) | Population genetics of structural variants in yak domestication. |
+| [**CoronaSV**](https://github.com/collaborativebioinformatics/coronasv) | Hackathon 2020. Structural variants in SARS-CoV-2 from short and long reads, cross-checked across callers. [*F1000Research* 2021](https://doi.org/10.12688/f1000research.51477.2) |
+| [**RPG**](https://github.com/collaborativebioinformatics/RPG_Pikachu) | Hackathon 2021. Reference Panel Generator: common 1000 Genomes alleles written into T2T-CHM13. [*F1000Research* 2022](https://doi.org/10.12688/f1000research.110194.1) |
+| [**contact-map-curator**](https://github.com/shangshanzhizhe/contact-map-curator) | Early prototype. Interactive genome assembly curation with Hi-C, Pore-C and CiFi contact maps. |
+| [**local_pca_mds**](https://github.com/shangshanzhizhe/local_pca_mds) | Scripts for local PCA and MDS along the genome, for finding large inversions. |
+| [**YakPopulationSV**](https://github.com/shangshanzhizhe/YakPopulationSV) | Long-read structural-variant workflows behind our yak domestication paper. |
 | [**bioinformatics_study**](https://github.com/shangshanzhizhe/bioinformatics_study) | 生物信息学基础算法的 Python 实现. Classic bioinformatics algorithms in Python. |
 
 <sub>Every figure on this page is a hand-written animated SVG stored in this repository. No external badge services.</sub>
